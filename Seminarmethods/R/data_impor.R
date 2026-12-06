@@ -1,3 +1,18 @@
+#' Import RNA-seq data
+#' @description
+#' Imports RNA-seq read counts and sample information
+#' from two tab-separated text files.
+#' @param counts_file Path to the RNA-seq counts file.
+#' @param sample_file Path to the sample information file.
+#' @return A list containing a count matrix and a sample table.
+#' @export
+#' @examples
+#' library(Seminarmethods)
+#' \dontrun{
+#' data <- import_data("../Data/E-MTAB-2523.counts.txt",
+#'                     "../Data/E-MTAB-2523_sample table.txt")
+#' }
+#'
 import_data <- function(counts_file, sample_file) {
 
   # Import gene expression counts
@@ -20,3 +35,4 @@ import_data <- function(counts_file, sample_file) {
   return(list(counts = as.matrix(counts),
               samples = samples))
 }
+
