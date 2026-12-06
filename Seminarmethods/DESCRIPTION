@@ -1,16 +1,23 @@
 Package: Seminarmethods
 Type: Package
-Title: What the Package Does (Title Case)
+Title: Seminar in Methods and Tools for Software Development in Bioinformatics
 Version: 0.1.0
 Authors@R: c(
-    person(
-      "Jane", "Doe",
-      email = "jane@example.com",
-      role = c("aut", "cre")
+    person("Martyna", "Slowikowska",
+           email = "a22marsl_student.his.se",
+           role = c("aut", "cre")),
+    person("Pola", "Szczepanik",
+           email = "a24polsz@student.his.se"
+           role = "aut")
     )
-  )
-Description: More about what it does (maybe more than one line).
-    Continuation lines should be indented.
-License: What license is it under?
+Description: Performs enrichment analysis on an RNA-seq dataset.
+License: All rights reserved
 Encoding: UTF-8
-LazyData: true
+Imports:
+    edgeR,
+    openxlsx,
+    clusterProfiler,
+    enrichplot,
+    org.Hs.eg.db,
+    stats,
+    utils
