@@ -4,11 +4,11 @@ run_edger <- function(filtered, samples){
   filtered <- edgeR::calcNormFactors(filtered)
 
   # Define disease groups
-  disease <- factor(samples$disease,
+  disease <- factor(ssamples[[disease_col]],
                     levels = c("normal", "carcinoma"))
 
   # Identify individual patients
-  individual <- factor(samples$individual)
+  individual <- factor(samples[[individual_col]])
 
   # Create the design matrix
   design <- stats::model.matrix(~ individual + disease)
@@ -20,7 +20,7 @@ run_edger <- function(filtered, samples){
   fit <- edgeR::glmQLFit(filtered, design)
 
   # Compare carcinoma and normal tissue
-  test <- edgeR::glmQLFTest(fit, coef = "diseasecarcinoma")
+  test <- edgeR::glmQLFTest(fit, coef = ncol(design))
 
   # Extract results for all genes
   results <- edgeR::topTags(test, n = Inf)$table
