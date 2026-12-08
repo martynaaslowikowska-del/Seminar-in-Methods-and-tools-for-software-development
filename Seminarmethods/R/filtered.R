@@ -4,22 +4,18 @@
 #' Removes low-expressed genes using edgeR based on
 #' the data obtained from import_data().
 #'
-#' @param counts A matrix of RNA-seq read counts returned
-#' by import_data().
-#' @param samples A data frame containing sample information
-#' returned by import_data().
-#' @param disease_col Name of the disease column.
+#' @param results A data frame returned by run_edger().
+#' @param fdr False discovery rate threshold.
+#' @param logfc Absolute log2 fold change threshold.
 #'
-#' @return A DGEList object containing filtered counts
-#' for differential expression analysis using run_edger().
+#' @return A data frame containing differentially expressed genes
+#' that can be passed directly to export_degs().
 #'
 #' @export
 #'
 #' @examples
 #' library(Seminarmethods)
-#' filter_genes(matrix(c(25, 50, 75, 100), nrow = 1),
-#'              data.frame(disease = c("normal", "normal",
-#'                                     "carcinoma", "carcinoma")))
+#' filter_degs(data.frame(logFC = 2, FDR = 0.01))
 
 filter_genes <- function(counts, samples, disease_col = "disease"){
 
