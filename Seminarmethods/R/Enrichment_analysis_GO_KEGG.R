@@ -24,10 +24,12 @@ enrichment_analysis <- function(entrez_ID,
                                 pval = 0.05,
                                 ontology_defined = 'MF'){
 
-  #setting up an if-stop condition for exception handling if p-value in function argument is not numeric value
-  if(!is.numeric(pval)){
-    stop('Provided p-value argument has to be numeric.')
-  }
+  #setting up an if-stop condition for exception handling if p-value in function argument is not numeric value, if argument is missing or p-value is not fitting the 0<p-value<1 criteria
+  if (!is.numeric(pval) ||
+      is.na(pval) ||
+      pval < 0 ||
+      pval > 1) {
+    stop("The p-value cutoff must be a single numeric value between 0 and 1.")}
 
   #performing GO over-representation analysis defined for the human species
   ora_GO <- clusterProfiler::enrichGO(
