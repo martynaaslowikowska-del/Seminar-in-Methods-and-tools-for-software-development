@@ -1,3 +1,24 @@
+#' enrichment_analysis
+#'
+#' @param entrez_ID
+#' Function parameter-vector obtained from the list holding Entrez ID (that were obtained from the conversion from gene symbols)
+#' @param pval
+#' Function parameter-numeric value defining the p value cutoff for the enrichment analysis.
+#' @param ontology_defined
+#' Function parameter specifying which gene ontology should be used for the over-representation analysis (GO).
+#' The accepted values for this parameter: "BP", "MF","CC","ALL".
+#'
+#' @returns
+#' List consisting of two variables, GO variable storing the results from GO over-representation analysis,
+#' KEGG variable storing the results from KEGG over-representation analysis.
+#' @export
+#'
+#' @examples
+#' \dontrun{DEGs_xlsx <- importing_DEGs("C:/Users/szcze/OneDrive/Dokumenty/dge_data1.xlsx",TRUE)
+#' gene_SYMBOLS <- extracting_SYMBOLS(DEGs_xlsx,'Gene.Symbol')
+#' converting <- entrez_ID_convert(gene_SYMBOLS)
+#' enrichment_analysis <- enrichment_analysis(converting$entrez_ID,0.05,'MF')}
+
 #setting up a function responsible for performing enrichment analysis
 enrichment_analysis <- function(entrez_ID,
                                 pval = 0.05,
