@@ -13,11 +13,14 @@ Authors@R: c(
 Description: Performs enrichment analysis on an RNA-seq dataset.
 License: All rights reserved
 Encoding: UTF-8
+LazyData: true
 Imports:
-    edgeR,
-    openxlsx,
     clusterProfiler,
+    edgeR,
     enrichplot,
+    ggplot2,
+    ggtree,
+    openxlsx,
     org.Hs.eg.db,
     stats,
     utils
