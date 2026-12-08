@@ -14,6 +14,7 @@ Description: Performs enrichment analysis on an RNA-seq dataset.
 License: All rights reserved
 Encoding: UTF-8
 LazyData: true
+Roxygen: list(markdown = TRUE)
 Imports:
     clusterProfiler,
     edgeR,
