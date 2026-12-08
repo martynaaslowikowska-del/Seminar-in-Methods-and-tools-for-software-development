@@ -7,14 +7,15 @@
 filter_degs(results, fdr = 0.05, logfc = 1)
 }
 \arguments{
-\item{results}{A data frame containing differential expression results.}
+\item{results}{A data frame returned by run_edger().}
 
 \item{fdr}{False discovery rate threshold.}
 
 \item{logfc}{Absolute log2 fold change threshold.}
 }
 \value{
-A data frame containing differentially expressed genes.
+A data frame containing differentially expressed genes
+that can be passed directly to export_degs().
 }
 \description{
 Filters differentially expressed genes based on

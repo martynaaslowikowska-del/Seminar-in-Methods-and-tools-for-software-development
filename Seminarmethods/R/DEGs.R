@@ -4,12 +4,12 @@
 #' Filters differentially expressed genes based on
 #' FDR and absolute log2 fold change.
 #'
-#' @param results A data frame containing differential expression results.
+#' @param results A data frame returned by run_edger().
 #' @param fdr False discovery rate threshold.
 #' @param logfc Absolute log2 fold change threshold.
 #'
-#' @return
-#' A data frame containing differentially expressed genes.
+#' @return A data frame containing differentially expressed genes
+#' that can be passed directly to export_degs().
 #'
 #' @export
 #'

@@ -2,7 +2,7 @@
 % Please edit documentation in R/analysis.R
 \name{run_edger}
 \alias{run_edger}
-\title{run_edger}
+\title{Perform differential expression analysis}
 \usage{
 run_edger(
   filtered,
@@ -14,9 +14,10 @@ run_edger(
 )
 }
 \arguments{
-\item{filtered}{A DGEList object containing filtered counts.}
+\item{filtered}{A DGEList object returned by filter_genes().}
 
-\item{samples}{A data frame containing sample information.}
+\item{samples}{A sample information table returned by import_data()
+as the samples element.}
 
 \item{disease_col}{Name of the disease column.}
 
@@ -28,16 +29,18 @@ run_edger(
 }
 \value{
 A data frame containing differential expression
-results and gene symbols.
+results and gene symbols for use in filter_degs().
 }
 \description{
-Normalises RNA-seq counts and performs differential
-expression analysis using edgeR.
+Normalises RNA-seq counts obtained from filter_genes()
+and performs differential expression analysis using edgeR.
 }
 \examples{
 library(Seminarmethods)
 \dontrun{
-run_edger(filtered, data$samples)
+data <- import_data("../Data/E-MTAB-2523.counts.txt",
+                    "../Data/E-MTAB-2523_sample table.txt")
+filtered <- filter_genes(data$counts, data$samples)
+results <- run_edger(filtered, data$samples)
 }
-
 }

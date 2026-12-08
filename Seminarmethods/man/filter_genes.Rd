@@ -7,17 +7,21 @@
 filter_genes(counts, samples, disease_col = "disease")
 }
 \arguments{
-\item{counts}{A matrix of RNA-seq read counts.}
+\item{counts}{A matrix of RNA-seq read counts returned
+by import_data().}
 
-\item{samples}{A data frame containing sample information.}
+\item{samples}{A data frame containing sample information
+returned by import_data().}
 
 \item{disease_col}{Name of the disease column.}
 }
 \value{
-A DGEList object containing filtered counts.
+A DGEList object containing filtered counts
+for differential expression analysis using run_edger().
 }
 \description{
-Removes low-expressed genes using edgeR.
+Removes low-expressed genes using edgeR based on
+the data obtained from import_data().
 }
 \examples{
 library(Seminarmethods)
