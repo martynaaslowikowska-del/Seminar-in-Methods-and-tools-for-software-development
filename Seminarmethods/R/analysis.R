@@ -1,28 +1,30 @@
-  #' run_edger
-  #'
-  #' @description
-  #' Normalises RNA-seq counts and performs differential
-  #' expression analysis using edgeR.
-  #'
-  #' @param filtered A DGEList object containing filtered counts.
-  #' @param samples A data frame containing sample information.
-  #' @param disease_col Name of the disease column.
-  #' @param individual_col Name of the individual column.
-  #' @param reference Name of the reference group.
-  #' @param comparison Name of the comparison group.
-  #'
-  #' @return
-  #' A data frame containing differential expression
-  #' results and gene symbols.
-  #'
-  #' @export
-  #'
- #' @examples
- #' library(Seminarmethods)
- #' degs <- data.frame(SYMBOL = c("GeneA", "GeneB"))
- #' filename <- export_degs(degs, tempfile(fileext = ".xlsx"))
- #' DEGs_xlsx <- importing_DEGs(filename)
- #' extracting_SYMBOLS(DEGs_xlsx, "SYMBOL")
+#' Perform differential expression analysis
+#'
+#' @description
+#' Normalises RNA-seq counts obtained from filter_genes()
+#' and performs differential expression analysis using edgeR.
+#'
+#' @param filtered A DGEList object returned by filter_genes().
+#' @param samples A sample information table returned by import_data()
+#' as the samples element.
+#' @param disease_col Name of the disease column.
+#' @param individual_col Name of the individual column.
+#' @param reference Name of the reference group.
+#' @param comparison Name of the comparison group.
+#'
+#' @return A data frame containing differential expression
+#' results and gene symbols for use in filter_degs().
+#'
+#' @export
+#'
+#' @examples
+#' library(Seminarmethods)
+#' \dontrun{
+#' data <- import_data("../Data/E-MTAB-2523.counts.txt",
+#'                     "../Data/E-MTAB-2523_sample table.txt")
+#' filtered <- filter_genes(data$counts, data$samples)
+#' results <- run_edger(filtered, data$samples)
+#' }
 
 run_edger <- function(filtered, samples,
                       disease_col = "disease",
