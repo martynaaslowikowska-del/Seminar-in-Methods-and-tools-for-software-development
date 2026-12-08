@@ -28,10 +28,12 @@ ORA_visualization(
 }
 \value{
 List consisting of four elements each of them containing different visualization results:
--\code{oraGO_dotplot} dot plot from ORA GO analysis results
--\code{oraKEGG_dotplot} dot plot from ORA KEGG analysis results
--\code{oraGO_treeplot} tree plot based on pairwise similarities of enriched terms from ORA GO analysis
--\code{oraKEGG_treeplot} tree plot based on pairwise similarities of enriched terms from ORA KEGG analysis
+\itemize{
+\item \code{oraGO_dotplot} dot plot from ORA GO analysis results
+\item \code{oraKEGG_dotplot} dot plot from ORA KEGG analysis results
+\item \code{oraGO_treeplot} tree plot based on pairwise similarities of enriched terms from ORA GO analysis
+\item \code{oraKEGG_treeplot} tree plot based on pairwise similarities of enriched terms from ORA KEGG analysis
+}
 }
 \description{
 ORA_visualization
