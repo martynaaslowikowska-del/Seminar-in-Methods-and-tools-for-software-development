@@ -1,3 +1,19 @@
+#' entrez_ID_convert
+#' @description
+#' Function responsible for converting stored gene symbols into Entrez IDs.
+#'
+#' @param gene_SYMBOLS
+#' Function parameter consisting of a vector storing the extracted gene Symbols.
+#'
+#' @returns
+#' List containing the extracted Entrez IDs, stored in a variable as well as Entrez IDs that were found to be duplicated.
+#' @export
+#'
+#' @examples
+#' \dontrun{DEGs_xlsx <- importing_DEGs("C:/Users/szcze/OneDrive/Dokumenty/dge_data1.xlsx",TRUE)
+#' gene_SYMBOLS <- extracting_SYMBOLS(DEGs_xlsx,'Gene.Symbol')
+#' entrez_ID_convert(gene_SYMBOLS)}
+
 #setting up a function responsible for converting gene Symbols into Entrez IDs processing for later enrichment analysis
 entrez_ID_convert <- function(gene_SYMBOLS){
 
