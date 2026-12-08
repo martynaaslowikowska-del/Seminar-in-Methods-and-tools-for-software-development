@@ -20,7 +20,13 @@ Exports differentially expressed genes to an Excel file.
 }
 \examples{
 library(Seminarmethods)
-export_degs(data.frame(SYMBOL = c("GeneA", "GeneB")),
-            tempfile(fileext = ".xlsx"))
 
+results <- data.frame(
+  SYMBOL = c("GeneA", "GeneB"),
+  logFC = c(2, -3),
+  FDR = c(0.01, 0.02)
+)
+
+degs <- filter_degs(results)
+export_degs(degs, tempfile(fileext = ".xlsx"))
 }
