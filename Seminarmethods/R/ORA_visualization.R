@@ -52,6 +52,21 @@ ORA_visualization <- function(GO,
                                                     size=14,
                                                     face='bold.italic'))
 
+  #exception handling if-stop in case the function parameters for tree plot visualization are not numeric
+  if (!is.numeric(num_top_terms_GO)){
+    stop("The provided function parameter for the top enriched terms (GO ORA) that will be visualized in the treeplot has to be numeric ")
+  }
+  if (!is.numeric(num_top_terms_KEGG)){
+    stop("The provided function parameter for the top enriched terms (KEGG ORA) that will be visualized in the treeplot has to be numeric ")
+  }
+  if (!is.numeric(cluster_num_GO)){
+    stop("The provided function parameter for the number of clusters (GO ORA) that will be visualized in the treeplot has to be numeric ")
+  }
+  if (!is.numeric(cluster_num_KEGG)){
+    stop("The provided function parameter for the number of clusters (KEGG ORA) that will be visualized in the treeplot has to be numeric ")
+  }
+
+
   #generating pairwise similarities on enriched terms based on ORA GO results
   ora_GO_similarity <- enrichplot::pairwise_termsim(GO)
 
