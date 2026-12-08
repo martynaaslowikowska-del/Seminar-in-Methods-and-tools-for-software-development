@@ -1,13 +1,17 @@
 #' Filter low-expressed genes
 #'
 #' @description
-#' Removes low-expressed genes using edgeR.
+#' Removes low-expressed genes using edgeR based on
+#' the data obtained from import_data().
 #'
-#' @param counts A matrix of RNA-seq read counts.
-#' @param samples A data frame containing sample information.
+#' @param counts A matrix of RNA-seq read counts returned
+#' by import_data().
+#' @param samples A data frame containing sample information
+#' returned by import_data().
 #' @param disease_col Name of the disease column.
 #'
-#' @return A DGEList object containing filtered counts.
+#' @return A DGEList object containing filtered counts
+#' for differential expression analysis using run_edger().
 #'
 #' @export
 #'
