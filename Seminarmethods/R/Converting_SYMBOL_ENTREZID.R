@@ -32,8 +32,8 @@ entrez_ID_convert <- function(gene_SYMBOLS){
   entrez_ID <- stats::na.omit(entrez_ID)
 
   #storing the duplicated Entrez IDs
-  duplicated<-entrez_ID[duplicated(entrez_ID)]
-  duplicated_entrez<-duplicated[!is.na(duplicated)]
+  duplicated_ids<-entrez_ID[duplicated(entrez_ID)]
+  duplicated_entrez<-duplicated_ids[!is.na(duplicated_ids)]
 
   #removing duplicates
   entrez_ID<-entrez_ID[!duplicated(entrez_ID)]
