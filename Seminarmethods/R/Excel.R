@@ -3,11 +3,11 @@
 #' @description
 #' Exports differentially expressed genes to an Excel file.
 #'
-#' @param degs A data frame containing differentially expressed genes.
+#' @param degs A data frame returned by filter_degs().
 #' @param filename Path and name of the output Excel file.
 #'
-#' @return
-#' The filename of the exported Excel file.
+#' @return The path to the exported Excel file, which can
+#' be passed directly to importing_DEGs().
 #'
 #' @export
 #'
