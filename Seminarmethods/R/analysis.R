@@ -17,12 +17,13 @@
   #'
   #' @export
   #'
-  #' @examples
-  #' library(Seminarmethods)
-  #' \dontrun{
-  #' run_edger(filtered, data$samples)
-  #' }
-  #'
+ #' @examples
+ #' library(Seminarmethods)
+ #' degs <- data.frame(SYMBOL = c("GeneA", "GeneB"))
+ #' filename <- export_degs(degs, tempfile(fileext = ".xlsx"))
+ #' DEGs_xlsx <- importing_DEGs(filename)
+ #' extracting_SYMBOLS(DEGs_xlsx, "SYMBOL")
+
 run_edger <- function(filtered, samples,
                       disease_col = "disease",
                       individual_col = "individual",
