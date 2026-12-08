@@ -19,7 +19,7 @@
 #' library(Seminarmethods)
 #' filter_genes(matrix(c(25, 50, 75, 100), nrow = 1),
 #'              data.frame(disease = c("normal", "normal",
-#' filter_degs(data.frame(logFC = 2, FDR = 0.01))
+#'                                     "carcinoma", "carcinoma")))
 
 filter_genes <- function(counts, samples, disease_col = "disease"){
 
