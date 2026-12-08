@@ -4,7 +4,10 @@
 #' from two tab-separated text files.
 #' @param counts_file Path to the RNA-seq counts file.
 #' @param sample_file Path to the sample information file.
-#' @return A list containing a count matrix and a sample table.
+#'
+#' @return A list containing a count matrix (counts)
+#' and a sample information table (samples) used by
+#' filter_genes() and run_edger().
 #' @export
 #' @examples
 #' library(Seminarmethods)
