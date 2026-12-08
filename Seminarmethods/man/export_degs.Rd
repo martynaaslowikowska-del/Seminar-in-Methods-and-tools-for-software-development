@@ -7,12 +7,13 @@
 export_degs(degs, filename)
 }
 \arguments{
-\item{degs}{A data frame containing differentially expressed genes.}
+\item{degs}{A data frame returned by filter_degs().}
 
 \item{filename}{Path and name of the output Excel file.}
 }
 \value{
-The filename of the exported Excel file.
+The path to the exported Excel file, which can
+be passed directly to importing_DEGs().
 }
 \description{
 Exports differentially expressed genes to an Excel file.

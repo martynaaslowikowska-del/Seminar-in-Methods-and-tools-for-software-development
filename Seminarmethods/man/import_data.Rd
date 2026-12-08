@@ -12,7 +12,9 @@ import_data(counts_file, sample_file)
 \item{sample_file}{Path to the sample information file.}
 }
 \value{
-A list containing a count matrix and a sample table.
+A list containing a count matrix (counts)
+and a sample information table (samples) used by
+filter_genes() and run_edger().
 }
 \description{
 Imports RNA-seq read counts and sample information
