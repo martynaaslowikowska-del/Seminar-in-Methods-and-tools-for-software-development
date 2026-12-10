@@ -87,6 +87,8 @@ First, clone the repository using Git Bash or the terminal.
 
 ```bash
 git clone https://github.com/martynaaslowikowska-del/Seminar-in-Methods-and-tools-for-software-development.git
+
+```r
 cd Seminar-in-Methods-and-tools-for-software-development/Seminarmethods
 ```
 
