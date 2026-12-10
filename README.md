@@ -70,8 +70,7 @@ cd Seminar-in-Methods-and-tools-for-software-development/Seminarmethods
 
 Open the `Seminarmethods.Rproj` file in RStudio.
 
-If devtools is not installed, run the following command
-in the R console.
+If devtools is not installed, run the following command in the R console.
 
 ```r
 install.packages("devtools")
