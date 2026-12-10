@@ -44,7 +44,19 @@ To run this package successfully, the user needs to supply RNA-seq counts and sa
 
 When running this package `export_degs()` function generates an Excel file storing the DEGss.
 * The DEGs Excel file should be defined as a function parameter in order for `importing_DEGs()` function to be able to execute the import.
-* DEGs Excel file should be examined in order to be able to specify the column containing gene symbols so it can be extracted in `extracting_SYMBOLS()` function. 
+* DEGs Excel file should be examined in order to be able to specify the column containing gene symbols so it can be extracted in `extracting_SYMBOLS()` function.
+
+## Input validation
+
+The package checks whether:
+
+- Sample names match and appear in the same order in both files.
+- The specified disease and individual columns exist.
+- The reference and comparison groups are different.
+- The sample information contains exactly the two specified groups.
+
+If any of these conditions are not met, the analysis stops
+and an error message is displayed.
   
 
 ## Usage instruction 
