@@ -19,7 +19,8 @@ The goal of this project is to develop a user-friendly algorithm that is reprodu
 The order of execution of functions contained in this package should be as follows: 
 * `import_data()` -> function responsible for importing RNA-seq counts and sample data
 * `filter_genes()` -> function responsible for removing low-expressed genes 
-* `run_edger()` -> function responsible for normalisation of RNA-seq count data and performing differential expression analysis 
+* `run_edger()` -> function responsible for normalisation of RNA-seq count data and performing differential expression analysis
+* `filter_degs()` -> function responsible for selecting differentially expressed genes based on FDR and absolute log2 fold change thresholds
 * `export_degs()` -> function responsible for exporting DEGs into an Excel file 
 * `importing_DEGs()` -> function responsible for importing DEGs from an Excel file 
 * `extracting_SYMBOLS()` -> function responsible for extracting the column storing gene symbols (from imported DEGs)
