@@ -26,7 +26,7 @@ The goal of this project is to develop a user-friendly algorithm that is reprodu
 * `enrichment_analysis()` -> function responsible for performing over-representation analysis (GO, KEGG)
 * `ORA_visualization()` -> function responsible for visualising ORA results in the form of a dot plot and a tree plot
 
-# Input file requirements
+## Input file requirements
 To run this package successfully, the user needs to supply RNA-seq counts and sample files. This package supports RNA-seq from *Homo sapiens*, as it is based on the human annotation database (`org.Hs.eg.db`)
 * `import_data()` function takes those files as function parameters.
 * RNA-seq counts file should contain a raw counts matrix.
