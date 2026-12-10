@@ -16,15 +16,24 @@ The goal of this project is to develop a user-friendly algorithm that is reprodu
 * Bioconductor version appropriately corresponding to the R version (here developed on R version 4.5.2 and Bioconductor version 3.22)
 
 ## Functions contained within this package 
+The order of execution of functions contained in this package should be as follows: 
 * `import_data()` -> function responsible for importing RNA-seq counts and sample data
 * `filter_genes()` -> function responsible for removing low-expressed genes 
 * `run_edger()` -> function responsible for normalisation of RNA-seq count data and performing differential expression analysis 
 * `export_degs()` -> function responsible for exporting DEGs into an Excel file 
 * `importing_DEGs()` -> function responsible for importing DEGs from an Excel file 
-* `extracting_SYMBOLS()` -> function responsible for extracting the column storing gene symbols (from imported DGEs)
+* `extracting_SYMBOLS()` -> function responsible for extracting the column storing gene symbols (from imported DEGs)
 * `entrez_ID_convert()` -> function responsible for converting gene symbols into Entrez IDs
 * `enrichment_analysis()` -> function responsible for performing over-representation analysis (GO, KEGG)
 * `ORA_visualization()` -> function responsible for visualising ORA results in the form of a dot plot and a tree plot
+
+## File manifest 
+* `Seminar-in-Methods-and-tools-for-software-development/README.md` -> project description and user manual
+* `Seminar-in-Methods-and-tools-for-software-development/Seminarmethods/R` -> folder containing all of the created functions for the enrichment analysis
+* `Seminar-in-Methods-and-tools-for-software-development/Seminarmethods/man` -> folder containing Rd files supplying the documentation for each function, based on `roxygen2`
+* `Seminar-in-Methods-and-tools-for-software-development/Seminarmethods/.Rbuildignore` -> file ignored and not monitored by Git
+* `Seminar-in-Methods-and-tools-for-software-development/Seminarmethods/DESCRIPTION` -> file containing description of the project, authors, encoding specification, etc., as well as the dependencies
+* `Seminar-in-Methods-and-tools-for-software-development/Seminarmethods/NAMESPACE` -> file defining the functions accesible by the users
 
 ## Input file requirements
 To run this package successfully, the user needs to supply RNA-seq counts and sample files. This package supports RNA-seq from *Homo sapiens*, as it is based on the human annotation database (`org.Hs.eg.db`)
