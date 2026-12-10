@@ -28,5 +28,7 @@ The goal of this project is to develop a user-friendly algorithm that is reprodu
 
 ## Usage instruction 
 
+* All of the necessary packages for execution of this project are contained within **Description**; therefore, they do not need individual installation.
+
 ## Help 
 In order to find out more information on how to implement functions in this package, use `help()` ex. `help("extracting_SYMBOLS"` to access individual documentation files. 
