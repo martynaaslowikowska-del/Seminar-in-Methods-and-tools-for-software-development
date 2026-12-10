@@ -5,7 +5,7 @@ Seminar for the course Methods and Tools for Software Development in Bioinformat
 **Enrichment analysis on RNA-seq data**
 
 ## Authors 
-Martyna Slowikowska and Pola Szczepanik. 
+Martyna Slowikowska and Pola Szczepanik
 
 ## Description 
 This project includes an analysis pipeline for RNA-seq enrichment analysis. It includes all necessary preprocessing steps, such as filtering low-expressed genes in order to identify differentially expressed genes in later steps based on FDR and log2 fold change and performing over-representation analysis (GO, KEGG) on the identified DEGs, which are later visualised in the form of a dot plot and a tree plot.
