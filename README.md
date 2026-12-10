@@ -24,7 +24,18 @@ The goal of this project is to develop a user-friendly algorithm that is reprodu
 * `extracting_SYMBOLS()` -> function responsible for extracting the column storing gene symbols (from imported DGEs)
 * `entrez_ID_convert()` -> function responsible for converting gene symbols into Entrez IDs
 * `enrichment_analysis()` -> function responsible for performing over-representation analysis (GO, KEGG)
-* `ORA_visualization()` -> function responsible for visualising ORA results in the form of a dot plot and a tree plot 
+* `ORA_visualization()` -> function responsible for visualising ORA results in the form of a dot plot and a tree plot
+
+# Input file requirements
+To run this package successfully, the user needs to supply RNA-seq counts and sample files. This package supports RNA-seq from *Homo sapiens*, as it is based on the human annotation database (`org.Hs.eg.db`)
+* `import_data()` function takes those files as function parameters.
+* RNA-seq counts file should contain a raw counts matrix.
+* RNA-seq sample file should contain information about the classification of the samples based on the individual they were obtained from, sex and the corresponding disease status.
+
+When running this package `export_degs()` function generates an Excel file storing the DGEs.
+* The DEGs Excel file should be defined as a function parameter in order for `importing_DGEs()` function to be able to execute the import.
+* DEGs Excel file should be examined in order to be able to specify the column containing gene symbols so it can be extracted in `extracting_SYMBOLS()` function. 
+  
 
 ## Usage instruction 
 
