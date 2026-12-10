@@ -32,7 +32,7 @@ The order of execution of functions contained in this package should be as follo
 * `Seminar-in-Methods-and-tools-for-software-development/README.md` -> project description and user manual
 * `Seminar-in-Methods-and-tools-for-software-development/Seminarmethods/R` -> folder containing all of the created functions for the enrichment analysis
 * `Seminar-in-Methods-and-tools-for-software-development/Seminarmethods/man` -> folder containing Rd files supplying the documentation for each function, based on `roxygen2`
-* `Seminar-in-Methods-and-tools-for-software-development/Seminarmethods/.Rbuildignore` -> file ignored and not monitored by Git
+* `Seminar-in-Methods-and-tools-for-software-development/Seminarmethods/.Rbuildignore` -> specifies files and directories that should be excluded when building the R package
 * `Seminar-in-Methods-and-tools-for-software-development/Seminarmethods/DESCRIPTION` -> file containing description of the project, authors, encoding specification, etc., as well as the dependencies
 * `Seminar-in-Methods-and-tools-for-software-development/Seminarmethods/NAMESPACE` -> file defining the functions accesible by the users
 
