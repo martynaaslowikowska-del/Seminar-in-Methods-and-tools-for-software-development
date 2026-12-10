@@ -37,14 +37,36 @@ The order of execution of functions contained in this package should be as follo
 * `Seminar-in-Methods-and-tools-for-software-development/Seminarmethods/NAMESPACE` -> file defining the functions accesible by the users
 
 ## Input file requirements
-To run this package successfully, the user needs to supply RNA-seq counts and sample files. This package supports RNA-seq from *Homo sapiens*, as it is based on the human annotation database (`org.Hs.eg.db`)
-* `import_data()` function takes those files as function parameters.
-* RNA-seq counts file should contain a raw counts matrix.
-* RNA-seq sample file should contain information about the classification of the samples based on the individual they were obtained from, sex and the corresponding disease status.
+The package requires two tab-separated text files containing RNA-seq
+counts and sample information. The enrichment analysis is designed
+for human data (*Homo sapiens*), as it uses the human annotation
+database (`org.Hs.eg.db`).
 
-When running this package `export_degs()` function generates an Excel file storing the DEGss.
-* The DEGs Excel file should be defined as a function parameter in order for `importing_DEGs()` function to be able to execute the import.
-* DEGs Excel file should be examined in order to be able to specify the column containing gene symbols so it can be extracted in `extracting_SYMBOLS()` function.
+Both files are provided as arguments to the `import_data()` function.
+
+- **RNA-seq counts file** – should contain raw read counts, with genes
+  in rows and samples in columns. The first column should contain
+  unique gene identifiers.
+- **Sample information file** – should contain sample identifiers,
+  individual identifiers and disease status. Additional information,
+  such as sex, can also be included.
+
+By default, the sample information file should contain the columns
+`sample`, `individual` and `disease`. The names of the `individual`
+and `disease` columns can be adjusted through function arguments.
+
+The sample names must be identical and appear in the same order
+in both files.
+
+The `export_degs()` function generates an Excel file containing
+the differentially expressed genes (DEGs). This file is then used
+as input for the functional enrichment analysis.
+
+- The path to the exported Excel file should be passed to the
+  `importing_DEGs()` function.
+- The column containing gene symbols should be specified when
+  using `extracting_SYMBOLS()`. By default, this column is named
+  `SYMBOL`.
 
 ## Input validation
 
