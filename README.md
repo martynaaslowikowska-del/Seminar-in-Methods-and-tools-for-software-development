@@ -1,14 +1,32 @@
 # Seminar-in-Methods-and-tools-for-software-development
-Seminar for the course Methods and Tools for Software Development in Bioinformatics - HIS. Owners: Martyna Slowikowska and Pola Szczepanik. 
+Seminar for the course Methods and Tools for Software Development in Bioinformatics - HIS. 
 
 # Project title 
 Enrichment analysis on RNA-seq data
 
-# Description 
+## Authors 
+Martyna Slowikowska and Pola Szczepanik. 
+
+## Description 
 This project includes an analysis pipeline for RNA-seq enrichment analysis. It includes all necessary preprocessing steps, such as filtering low-expressed genes in order to identify differentially expressed genes in later steps based on FDR and log2 fold change and performing over-representation analysis (GO, KEGG) on the identified DEGs, which are later visualised in the form of a dot plot and a tree plot.
 The goal of this project is to develop a user-friendly algorithm that is reproducible, clear and allows users to adjust it based on the needs of their analysis. 
 
-# Usage instruction 
+## Requirements 
+* R version 4.2 or higher
+* Bioconductor version appropriately corresponding to the R version (here developed on R version 4.5.2 and Bioconductor version 3.22)
 
-# Help 
+## Functions contained within this package 
+* `import_data()` -> function responsible for importing RNA-seq counts and sample data
+* `filter_genes()` -> function responsible for removing low-expressed genes 
+* `run_edger()` -> function responsible for normalisation of RNA-seq count data and performing differential expression analysis 
+* `export_degs()` -> function responsible for exporting DEGs into an Excel file 
+* `importing_DEGs()` -> function responsible for importing DEGs from an Excel file 
+* `extracting_SYMBOLS()` -> function responsible for extracting the column storing gene symbols (from imported DGEs)
+* `entrez_ID_convert()` -> function responsible for converting gene symbols into Entrez IDs
+* `enrichment_analysis()` -> function responsible for performing over-representation analysis (GO, KEGG)
+* `ORA_visualization()` -> function responsible for visualising ORA results in the form of a dot plot and a tree plot 
+
+## Usage instruction 
+
+## Help 
 In order to find out more information on how to implement functions in this package, use `help()` ex. `help("extracting_SYMBOLS"` to access individual documentation files. 
