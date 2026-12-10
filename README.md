@@ -47,6 +47,15 @@ When running this package `export_degs()` function generates an Excel file stori
   
 
 ## Usage instruction 
+To be able to use this package, clone it to your local repository (done in Git Bash) 
+`git clone https://github.com/martynaaslowikowska-del/Seminar-in-Methods-and-tools-for-software-development.git
+cd Seminar-in-Methods-and-tools-for-software-development/Seminarmethods` 
+In your R Console, execute the following commands:
+If you do not have `devtools` package installed: 
+`install.packages('devtools')`
+Then: 
+`devtools::install()
+library(Seminarmethods`)
 
 * All of the necessary packages for execution of this project are contained within **Description**; therefore, they do not need individual installation.
 
