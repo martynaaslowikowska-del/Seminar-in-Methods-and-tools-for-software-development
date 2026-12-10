@@ -2,7 +2,7 @@
 Seminar for the course Methods and Tools for Software Development in Bioinformatics - HIS. 
 
 # Project title 
-Enrichment analysis on RNA-seq data
+**Enrichment analysis on RNA-seq data**
 
 ## Authors 
 Martyna Slowikowska and Pola Szczepanik. 
