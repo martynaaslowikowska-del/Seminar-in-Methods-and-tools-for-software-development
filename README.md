@@ -32,8 +32,8 @@ To run this package successfully, the user needs to supply RNA-seq counts and sa
 * RNA-seq counts file should contain a raw counts matrix.
 * RNA-seq sample file should contain information about the classification of the samples based on the individual they were obtained from, sex and the corresponding disease status.
 
-When running this package `export_degs()` function generates an Excel file storing the DGEs.
-* The DEGs Excel file should be defined as a function parameter in order for `importing_DGEs()` function to be able to execute the import.
+When running this package `export_degs()` function generates an Excel file storing the DEGss.
+* The DEGs Excel file should be defined as a function parameter in order for `importing_DEGs()` function to be able to execute the import.
 * DEGs Excel file should be examined in order to be able to specify the column containing gene symbols so it can be extracted in `extracting_SYMBOLS()` function. 
   
 
