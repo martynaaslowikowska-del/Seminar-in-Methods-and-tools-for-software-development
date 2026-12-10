@@ -59,19 +59,30 @@ If any of these conditions are not met, the analysis stops
 and an error message is displayed.
   
 
-## Usage instruction 
-To be able to use this package, clone it to your local repository (done in Git Bash) 
-* `git clone https://github.com/martynaaslowikowska-del/Seminar-in-Methods-and-tools-for-software-development.git
-cd Seminar-in-Methods-and-tools-for-software-development/Seminarmethods`
+## Usage instructions
 
-In your R Console, execute the following commands:
-If you do not have `devtools` package installed: 
+First, clone the repository using Git Bash or the terminal.
 
-* `install.packages('devtools')`
-Then:
+```bash
+git clone https://github.com/martynaaslowikowska-del/Seminar-in-Methods-and-tools-for-software-development.git
+cd Seminar-in-Methods-and-tools-for-software-development/Seminarmethods
+```
 
-* `devtools::install()
-library(Seminarmethods`)
+Open the `Seminarmethods.Rproj` file in RStudio.
+
+If devtools is not installed, run the following command
+in the R console.
+
+```r
+install.packages("devtools")
+```
+
+Install and load the package.
+
+```r
+devtools::install()
+library(Seminarmethods)
+```
 
 * All of the necessary packages for execution of this project are contained within **Description**; therefore, they do not need individual installation.
 
